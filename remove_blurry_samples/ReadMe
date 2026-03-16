@@ -1,0 +1,4 @@
+cd /home/nio/behavior_recognition_project/knowledge/remove_blurry_samples
+
+python3 remove_blurry_samples.py --input_dir /home/nio/behavior_recognition_project/knowledge/remove_blurry_samples/Before --output_dir /home/nio/behavior_recognition_project/knowledge/remove_blurry_samples/After --threshold 150
+
